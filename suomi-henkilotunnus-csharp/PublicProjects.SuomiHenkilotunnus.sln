@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.SuomiHenkilotunnus", "src\PublicProjects.SuomiHenkilotunnus\PublicProjects.SuomiHenkilotunnus.csproj", "{371279DE-A4CC-5EEE-9E92-9E5501A7FAF6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.SuomiHenkilotunnus.Tests", "tests\PublicProjects.SuomiHenkilotunnus.Tests\PublicProjects.SuomiHenkilotunnus.Tests.csproj", "{201445CD-4D4D-57CC-8FC4-75A838EDCA38}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{371279DE-A4CC-5EEE-9E92-9E5501A7FAF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{371279DE-A4CC-5EEE-9E92-9E5501A7FAF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{371279DE-A4CC-5EEE-9E92-9E5501A7FAF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{371279DE-A4CC-5EEE-9E92-9E5501A7FAF6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{201445CD-4D4D-57CC-8FC4-75A838EDCA38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{201445CD-4D4D-57CC-8FC4-75A838EDCA38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{201445CD-4D4D-57CC-8FC4-75A838EDCA38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{201445CD-4D4D-57CC-8FC4-75A838EDCA38}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C6698D1C-FDA3-599E-9B9A-B13BBDF2FBCA}
+	EndGlobalSection
+EndGlobal
