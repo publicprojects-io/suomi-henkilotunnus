@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:suomi_henkilotunnus, "~> 0.1.0"}
+    {:suomi_henkilotunnus, "~> 0.1.1"}
   ]
 end
 ```

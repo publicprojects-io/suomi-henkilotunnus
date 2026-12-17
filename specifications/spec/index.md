@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Identity Code (HETU) (Finland)"
 identifier: suomi-henkilotunnus
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Identity Code (HETU) — Henkilötunnus (HETU) |
 | Country | Finland (Suomi), ISO 3166 code `FI` |
 | Slug | `suomi-henkilotunnus` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`suomi-henkilotunnus`](https://github.com/publicprojects-io/suomi-henkilotunnus/tree/main/implementations/rust) (Rust) |
 

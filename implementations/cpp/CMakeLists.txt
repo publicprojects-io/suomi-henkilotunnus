@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(suomi_henkilotunnus
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Personal Identity Code (HETU) of Finland"
   HOMEPAGE_URL "https://github.com/publicprojects-io/suomi-henkilotunnus/tree/main/implementations/cpp"
   LANGUAGES CXX)

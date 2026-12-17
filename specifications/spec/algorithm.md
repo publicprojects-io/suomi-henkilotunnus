@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Identity Code (HETU) (Finland)"
 identifier: suomi-henkilotunnus
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -190,5 +190,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `suomi-henkilotunnus` of `generator/defs/suomi-henkilotunnus/defs/rust.rs` in the Rust
+The reference implementation is section `suomi-henkilotunnus` of `suomi-henkilotunnus/defs/rust.rs` in the Rust
 generator, emitted as the crate [`suomi-henkilotunnus`](https://github.com/publicprojects-io/suomi-henkilotunnus/tree/main/implementations/rust).

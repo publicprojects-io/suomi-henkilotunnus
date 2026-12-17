@@ -1,7 +1,7 @@
 ---
 title: "Requirements: Personal Identity Code (HETU) (Finland)"
 identifier: suomi-henkilotunnus
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
