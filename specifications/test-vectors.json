@@ -1,0 +1,117 @@
+{
+  "identifier": "suomi-henkilotunnus",
+  "crate": "suomi-henkilotunnus",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "131052-308T",
+      "expected": "Ok",
+      "compact": "131052-308T"
+    },
+    {
+      "id": "TV-2",
+      "input": "131052-308U",
+      "expected": "Checksum",
+      "compact": "131052-308U"
+    },
+    {
+      "id": "TV-3",
+      "input": "311152-308T",
+      "expected": "Date",
+      "compact": "311152-308T"
+    },
+    {
+      "id": "TV-4",
+      "input": "131052-001T",
+      "expected": "Structure",
+      "compact": "131052-001T"
+    },
+    {
+      "id": "TV-5",
+      "input": "131052-308",
+      "expected": "Length",
+      "compact": "131052-308"
+    },
+    {
+      "id": "TV-6",
+      "input": "131052x308T",
+      "expected": "Characters",
+      "compact": "131052x308T"
+    },
+    {
+      "id": "TV-7",
+      "input": "131052-308t",
+      "expected": "Characters",
+      "compact": "131052-308t"
+    },
+    {
+      "id": "TV-8",
+      "input": "311280-888Y",
+      "expected": "Ok",
+      "compact": "311280-888Y"
+    },
+    {
+      "id": "TV-9",
+      "input": "131052+308T",
+      "expected": "Ok",
+      "compact": "131052+308T"
+    },
+    {
+      "id": "TV-10",
+      "input": "131052U308T",
+      "expected": "Ok",
+      "compact": "131052U308T"
+    },
+    {
+      "id": "TV-11",
+      "input": "290200A002C",
+      "expected": "Ok",
+      "compact": "290200A002C"
+    },
+    {
+      "id": "TV-12",
+      "input": "290200+002C",
+      "expected": "Date",
+      "compact": "290200+002C"
+    },
+    {
+      "id": "TV-13",
+      "input": "131052-001B",
+      "expected": "Structure",
+      "compact": "131052-001B"
+    },
+    {
+      "id": "TV-14",
+      "input": "131052-900T",
+      "expected": "Structure",
+      "compact": "131052-900T"
+    },
+    {
+      "id": "TV-15",
+      "input": "131052-308A",
+      "expected": "Checksum",
+      "compact": "131052-308A"
+    },
+    {
+      "id": "TV-16",
+      "input": "§31052-308T",
+      "expected": "Characters",
+      "compact": "§31052-308T"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "131052-308T",
+      "compact": "131052-308T"
+    }
+  ]
+}
